@@ -1,11 +1,11 @@
 {
   "id": "com.rdkcentral.nativeplayer",
-  "version": "0.1.2",
+  "version": "auto",
   "name": "nativeplayer",
   "packageType": "service",
   "entryPoint": "/usr/bin/nativeplayer",
   "dependencies": {
-    "com.rdkcentral.base": "0.4.0"
+    "com.rdkcentral.base": "0.5.0"
   },
   "permissions": [
     "urn:rdk:permission:firebolt",
