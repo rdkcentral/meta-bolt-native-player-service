@@ -6,6 +6,7 @@
      layer version the app depends on. During development, a revision of a development
      version may be used as well. -->
   <project remote="rdkcentral" name="meta-bolt-distro" upstream="main" revision="refs/tags/0.5.0" path="bolt"/>
+  <project remote="rdkcentral" name="meta-rdk-auxiliary" upstream="main" revision="refs/tags/1.11.1" path="meta-rdk-auxiliary"/>
 
 <!-- add other repositories required by your application here -->
 </manifest>
